@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>criar conta</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main id="form_container">
+        <div id="form_header">
+            <h1 id="form_title"> criar conta</h1>
+            <button class="btn_default">
+                <i class="fa-solid fa-right-to-bracket"></i>
+            </button>
+        </div>
+        <form id="forms">
+            <div id="input_container">
+                <div class="input_box">
+                    <label for="nome" class="form_label">primeiro nome</label>                
+                    <div class="input_field">
+                        <input type="text" name="nome" id="nome" class="form_control" placeholder="digite seu nome aqui" >
+                        <i class="fa-solid fa-circle-user"></i>
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="input_box">
+                    <label for="ultimo_nome" class="form_label">ultimo nome</label> 
+                    <div class="input_field">
+                        <input type="text" name="ultimo_nome" id="ultimo_nome"class="form_control" placeholder="digite seu ultimo nome aqui" >
+                        <i class="fa-solid fa-circle-user"></i>
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="input_box">
+                    <label for="nascimento" class="form_label">nascimento</label>                
+                    <div class="input_field">
+                        <input type="date" name="nascimento" id="nascimento"class="form_control" placeholder="digite sua data de nascimento aqui">
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="input_box">
+                    <label for="email" class="form_label">e-mail</label>                
+                    <div class="input_field">
+                        <input type="email" name="email" id="email" class="form_control" placeholder="digite seu email aqui">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="input_box">
+                    <label for="senha" class="form_label">senha</label>                
+                    <div class="input_field">
+                        <input type="password" name="senha" id="senha" class="form_control"placeholder="********">
+                        <i class="fa-solid fa-eye-slash password_icon"></i>
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="input_box">
+                    <label for="confirmar-senha" class="form_label">confirmar senha</label>                
+                    <div class="input_field">
+                        <input type="password" name="confirmar-senha" id="confirmar-senha" class="form_control" placeholder="*******" >
+                        <i class="fa-solid fa-eye-slash password_icon"></i>
+                    </div>
+                    <span class="error"></span>
+                </div>
+                <div class="radio_container">
+                    <label class="form_label">genero</label>
+                    <div id="generos_inputs">
+                        <div class="radio_box">
+                            <input type="radio" name="genero" id="feminino" value="feminino" class="form_control"><label for="feminino" class="form_label">feminino</label>
+                        </div>
+
+                        <div class="radio_box">
+                            <input type="radio" name="genero" id="masculino" value="masculino" class="form_control">
+                            <label for="masculino" class="form_label">masculino</label>
+                        </div>
+
+                        <div class="radio_box">
+                            <input type="radio" name="genero" id="outros" value="outros"class="form_control">
+                            <label for="outros" class="form_label">outros</label>
+                        </div>
+                    </div>
+                    <span class="error"></span>
+                </div>
+            </div>
+            <button class="btn_default" type="submit"><i class="fa-solid fa-check"></i>Criar Conta</button>
+        </form>
+    </main>
+</body>
+</html>
